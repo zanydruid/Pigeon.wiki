@@ -16,17 +16,32 @@
    - number of customers beyond certain consumption.
 
 ## Inventory ##
-1. Create an inventory.
-2. Edit an inventory.
-3. Delete an inventory.
-4. Get a list of inventories.
-5. Search an inventory by
+1. Create an inventory or inventories.
+2. Record cost of a batch.
+3. Edit an inventory.
+4. Delete an inventory.
+5. Get a list of inventories.
+6. Search an inventory by
    - name.
    - brand.
    - color.
    - category.
-6. View statistics of inventories
+7. View statistics of inventories
    - total storage.
    - monthly in and out.
-   - purchase cost.
+
+## Sale ##
+1. Create an order.
+2. Edit an order.
+3. Delete an order.
+4. Search order(s) by
+   - customer's name.
+   - time period.
+   - inventory.
+
+## Logistics ##
+1. Create a shipment.
+2. Edit a shipment.
+4. Delete a shipment.
+3. Track a shipment.
 
