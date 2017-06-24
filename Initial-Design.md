@@ -23,7 +23,3 @@ There are four major divisions in Pigeon.
 2. Track
 
 ## Architecture ##
-Implement micro-services to separate each division.
-
-### reference doc ###
-http://microservices.io/patterns/microservices.html
