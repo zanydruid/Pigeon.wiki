@@ -45,3 +45,8 @@
 4. Delete a shipment.
 3. Track a shipment.
 
+
+work flow
+
+https://www.lucidchart.com/documents/edit/f33922bd-2917-4584-bc37-2835cb986edf#
+
